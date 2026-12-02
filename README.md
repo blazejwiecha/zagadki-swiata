@@ -1,6 +1,6 @@
 # Notatnik badań: trudne tematy bez skrótów
 
-**Aktualizacja:** 2 grudnia 2026 · **Najnowszy wpis:** runda 82
+**Aktualizacja:** 2 grudnia 2026 · **Najnowszy wpis:** runda 83
 
 Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie wiemy. Szczegółowe argumenty oraz bibliografia są w dziennikach rund i dossier.
 
@@ -8,11 +8,11 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 | Runda | Temat i wynik | Status dowodu | Szczegóły |
 |---:|---|---|---|
+| 83 | Model LUNA odtwarza prawdopodobne rozmieszczenie komórek na podstawie ekspresji genów; przetestowany na dużych atlasach mysiego mózgu i modelu Parkinsona, ale działa w 2D i korzysta z nauczonych priorytetów przestrzennych. | Recenzowany artykuł; generatywny model zweryfikowany danymi przestrzennymi | [Dziennik 83](research-log/2026-12-02-round-83.md) |
 | 82 | W cienkich filmach nadprzewodzących kupratów z warstwą CuO₂ uzyskano domieszkowanie dziurowe i elektronowe; w próbce dziurowej opór spadł do zera przy 24 K. To nowa platforma, nie rozwiązanie mechanizmu nadprzewodnictwa. | Recenzowany artykuł Nature; wczesna wersja zaakceptowanego manuskryptu | [Dziennik 82](research-log/2026-12-02-round-82.md) |
 | 81 | Modele wskazują koszt energetyczny dokładnego odczytu gradientu i kompromis między pochłanianiem sygnału a jego wysysaniem sąsiadom; jedna praca PRL opublikowana, druga na razie przyjęta. | Teoria i ponowna analiza danych chemotaksji; bez nowego eksperymentu | [Dziennik 81](research-log/2026-12-02-round-81.md) |
 | 80 | W laboratorium część kolonii gonokoków wywracała się na zewnątrz i rozsiewała żywe komórki; mechanizm tlenu i adhezji wspiera eksperyment i model, ale in vivo niebadany. | Recenzowany artykuł; eksperyment in vitro i model mechaniczny | [Dziennik 80](research-log/2026-11-28-round-80.md) |
 | 79 | Dipolowe ekscytony wykazują jednocześnie uporządkowanie krystaliczne i koherencję; mocna sygnatura supersolidu w mezoskopowym układzie, wsparta obliczeniami. | Recenzowany artykuł; eksperyment i model numeryczny | [Dziennik 79](research-log/2026-11-27-round-79.md) |
-| 78 | Zintegrowana pamięć fotoniczna osiągnęła 90,2% zapisu i odczytu oraz 99,3% wierności time-bin; to eksperyment laboratoryjny, nie gotowy repeater. | Recenzowany artykuł; pamięć w kryształowej wnęce falowodowej | [Dziennik 78](research-log/2026-11-27-round-78.md) |
 
 ## Jak szybko znaleźć informacje
 
@@ -38,6 +38,7 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 - [Pamięci kwantowe i sieci fotoniczne](dossiers/quantum-memories.md)
 - [Supersolidy i kwantowe fazy materii](dossiers/supersolids.md)
 - [Nadprzewodnictwo kupratów i warstwy CuO₂](dossiers/cuprate-superconductivity.md)
+- [Przestrzenna organizacja komórek i transkryptomika](dossiers/spatial-transcriptomics.md)
 - [Fizyka biofilmów i kolonii bakteryjnych](dossiers/biofilm-physics.md)
 - [Biofizyka sygnalizacji i czujników komórkowych](dossiers/biophysical-sensing.md)
 - [Asymetria materia–antymateria](dossiers/matter-antimatter/README.md)
