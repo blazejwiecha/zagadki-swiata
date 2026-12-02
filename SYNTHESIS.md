@@ -73,3 +73,10 @@ Dipolowe ekscytony w sieci tworzyły uporządkowane wzory dla kilku ułamkowych 
 ## Aktualizacja z rundy 80 — ewersja kolonii bakteryjnych
 
 W komorze laboratoryjnej część kolonii gonokoków wywracała się od środka na zewnątrz, a żywe komórki tworzyły nowe skupiska. Eksperymenty z dostępnością tlenu i model uproszczonej mechaniki wspierają rolę różnic w aktywności pili oraz niestabilności kształtu. To wynik in vitro dla jednego gatunku; wpływu na zakażenie u człowieka nie sprawdzono. [Dziennik rundy 80](research-log/2026-11-28-round-80.md).
+
+
+## Aktualizacja z rundy 81 — energetyczny koszt czucia gradientu i kompromisy między komórkami
+
+Dwie prace APS analizują, jak komórki odczytują rozkład cząsteczek sygnałowych. W opublikowanym artykule PRL Alonso, Kirkegaard i Endres wyprowadzają zależność między niepewnością wykrywania gradientu, liczbą pochłoniętych ligandów i produkcją entropii. Kierunek wymaga porównania napływu z różnych stron komórki, a więc informacji o asymetrii strumienia, nie tylko o łącznej liczbie cząsteczek. Ponowna analiza chemotaksji *Dictyostelium* sugeruje, że w badanym przypadku ograniczeniem może być szum zliczania, a koszt metaboliczny jest mały.
+
+Praca to wyprowadzenie teoretyczne połączone z ponowną analizą wcześniejszych danych, nie nowy eksperyment. Towarzysząca jej praca o zespołach komórek pozostaje na stronie APS oznaczona jako „Accepted Paper”. Jej model przewiduje, że pochłanianie może ograniczać ponowne wiązanie ligandu dla danej komórki, ale jednocześnie zubażać sygnał dla sąsiadów. Optymalna intensywność pochłaniania zależy od geometrii i celu pomiaru; nie ma jednej reguły dla wszystkich skupisk. [Dziennik rundy 81](research-log/2026-12-02-round-81.md).
