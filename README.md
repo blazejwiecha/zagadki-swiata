@@ -1,6 +1,6 @@
 # Notatnik badań: trudne tematy bez skrótów
 
-**Aktualizacja:** 2 grudnia 2026 · **Najnowszy wpis:** runda 83
+**Aktualizacja:** 2 grudnia 2026 · **Najnowszy wpis:** runda 98
 
 Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie wiemy. Szczegółowe argumenty oraz bibliografia są w dziennikach rund i dossier.
 
@@ -8,11 +8,11 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 | Runda | Temat i wynik | Status dowodu | Szczegóły |
 |---:|---|---|---|
-| 83 | Model LUNA odtwarza prawdopodobne rozmieszczenie komórek na podstawie ekspresji genów; przetestowany na dużych atlasach mysiego mózgu i modelu Parkinsona, ale działa w 2D i korzysta z nauczonych priorytetów przestrzennych. | Recenzowany artykuł; generatywny model zweryfikowany danymi przestrzennymi | [Dziennik 83](research-log/2026-12-02-round-83.md) |
-| 82 | W cienkich filmach nadprzewodzących kupratów z warstwą CuO₂ uzyskano domieszkowanie dziurowe i elektronowe; w próbce dziurowej opór spadł do zera przy 24 K. To nowa platforma, nie rozwiązanie mechanizmu nadprzewodnictwa. | Recenzowany artykuł Nature; wczesna wersja zaakceptowanego manuskryptu | [Dziennik 82](research-log/2026-12-02-round-82.md) |
-| 81 | Modele wskazują koszt energetyczny dokładnego odczytu gradientu i kompromis między pochłanianiem sygnału a jego wysysaniem sąsiadom; jedna praca PRL opublikowana, druga na razie przyjęta. | Teoria i ponowna analiza danych chemotaksji; bez nowego eksperymentu | [Dziennik 81](research-log/2026-12-02-round-81.md) |
-| 80 | W laboratorium część kolonii gonokoków wywracała się na zewnątrz i rozsiewała żywe komórki; mechanizm tlenu i adhezji wspiera eksperyment i model, ale in vivo niebadany. | Recenzowany artykuł; eksperyment in vitro i model mechaniczny | [Dziennik 80](research-log/2026-11-28-round-80.md) |
-| 79 | Dipolowe ekscytony wykazują jednocześnie uporządkowanie krystaliczne i koherencję; mocna sygnatura supersolidu w mezoskopowym układzie, wsparta obliczeniami. | Recenzowany artykuł; eksperyment i model numeryczny | [Dziennik 79](research-log/2026-11-27-round-79.md) |
+| 98 | Analiza tętnic wieńcowych łączy warianty GWAS z enhancerami, typami i stanami komórek oraz genami; 11 269 caQTL i testy CRISPRi/Perturb-seq wskazują m.in. program przebudowy macierzy zewnątrzkomórkowej mięśni gładkich. | Recenzowany artykuł Nature; multi-omics z ludzkiej tkanki oraz funkcjonalne testy CRISPRi | [Dziennik 98](research-log/2026-12-02-round-98.md) |
+| 97 | ORIDTP wygenerował peptydy koagonistyczne GLP-1R/GCGR poprawiające masę i glikemię u myszy oraz inhibitory PD-1/CTLA-4; w modelu mysich nowotworów z humanizowanymi punktami kontrolnymi jeden kandydat zmniejszył objętość guza o 94,2% względem kontroli. | Recenzowany artykuł Nature; eksperymenty komórkowe i przedkliniczne modele mysie | [Dziennik 97](research-log/2026-12-02-round-97.md) |
+| 96 | Nowa strategia polimeryzacji enzymatycznej uzyskała naturalne polisacharydy do 660 kg/mol przy polidyspersyjności poniżej 1,05, z mechanizmem opartym na szybkim równoważeniu związanych i wolnych inicjatorów. | Recenzowany artykuł Nature; synteza eksperymentalna i analiza mechanizmu | [Dziennik 96](research-log/2026-12-02-round-96.md) |
+| 95 | Ekspresja EpTFIIAγ z grzyba ekstremofilnego w badanych liniach pszenicy, ryżu i kukurydzy zwiększała odporność na suszę; polepszony plon przy ograniczonej wodzie raportowano w doświadczeniach polowych, lecz efekt różnił się między gatunkami i warunkami. | Recenzowany artykuł Nature; transgeniczne linie i testy polowe | [Dziennik 95](research-log/2026-12-02-round-95.md) |
+| 94 | Cryo-EM i testy transpozycji rekonstruują kolejne etapy PseCAST: od rozpoznania celu i oligomeryzacji TnsC do rekrutacji oraz aktywacji TnsAB; holokompleks ma ok. 1,2 MDa. | Recenzowany artykuł Nature; struktury cryo-EM połączone z walidacją funkcjonalną | [Dziennik 94](research-log/2026-12-02-round-94.md) |
 
 ## Jak szybko znaleźć informacje
 
@@ -23,6 +23,8 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 5. **[Archiwum dawnego README](HISTORY.md)** — starsze, rozwinięte streszczenia z poprzedniej strony głównej.
 
 ## Dossier tematyczne
+
+- [Zbiorczy spis rund 84–98: piętnaście wyników naukowych](dossiers/research-batch-84-98.md)
 
 - [Życie pozaziemskie i UAP](aliens-uap/README.md)
 - [Piramidy](pyramids/README.md)
