@@ -1,6 +1,6 @@
 # Notatnik badań: trudne tematy bez skrótów
 
-**Aktualizacja:** 28 listopada 2026 · **Najnowszy wpis:** runda 80
+**Aktualizacja:** 2 grudnia 2026 · **Najnowszy wpis:** runda 81
 
 Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie wiemy. Szczegółowe argumenty oraz bibliografia są w dziennikach rund i dossier.
 
@@ -8,11 +8,11 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 | Runda | Temat i wynik | Status dowodu | Szczegóły |
 |---:|---|---|---|
+| 81 | Modele wskazują koszt energetyczny dokładnego odczytu gradientu i kompromis między pochłanianiem sygnału a jego wysysaniem sąsiadom; jedna praca PRL opublikowana, druga na razie przyjęta. | Teoria i ponowna analiza danych chemotaksji; bez nowego eksperymentu | [Dziennik 81](research-log/2026-12-02-round-81.md) |
 | 80 | W laboratorium część kolonii gonokoków wywracała się na zewnątrz i rozsiewała żywe komórki; mechanizm tlenu i adhezji wspiera eksperyment i model, ale in vivo niebadany. | Recenzowany artykuł; eksperyment in vitro i model mechaniczny | [Dziennik 80](research-log/2026-11-28-round-80.md) |
 | 79 | Dipolowe ekscytony wykazują jednocześnie uporządkowanie krystaliczne i koherencję; mocna sygnatura supersolidu w mezoskopowym układzie, wsparta obliczeniami. | Recenzowany artykuł; eksperyment i model numeryczny | [Dziennik 79](research-log/2026-11-27-round-79.md) |
 | 78 | Zintegrowana pamięć fotoniczna osiągnęła 90,2% zapisu i odczytu oraz 99,3% wierności time-bin; to eksperyment laboratoryjny, nie gotowy repeater. | Recenzowany artykuł; pamięć w kryształowej wnęce falowodowej | [Dziennik 78](research-log/2026-11-27-round-78.md) |
 | 77 | Masery przypisywane ramieniu Normy mogą śledzić front uderzeniowy poprzeczki Drogi Mlecznej; to interpretacja symulacyjna, nie rozstrzygnięty konsensus. | Recenzowany artykuł; dopasowanie danych do symulacji N-body i hydrodynamiki | [Dziennik 77](research-log/2026-11-27-round-77.md) |
-| 76 | GPM J071507−114153 emituje impulsy radiowe co 7,9 min w układzie białego karła i gwiazdy typu G; mechanizm całej klasy pozostaje otwarty. | Recenzowany artykuł; obserwacje radiowe, timing i widma optyczne | [Dziennik 76](research-log/2026-11-27-round-76.md) |
 
 ## Jak szybko znaleźć informacje
 
@@ -38,6 +38,7 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 - [Pamięci kwantowe i sieci fotoniczne](dossiers/quantum-memories.md)
 - [Supersolidy i kwantowe fazy materii](dossiers/supersolids.md)
 - [Fizyka biofilmów i kolonii bakteryjnych](dossiers/biofilm-physics.md)
+- [Biofizyka sygnalizacji i czujników komórkowych](dossiers/biophysical-sensing.md)
 - [Asymetria materia–antymateria](dossiers/matter-antimatter/README.md)
 - [Rzadkie rozpady mezonów](dossiers/rare-decays/README.md)
 - [Struktura hadronów ciężkich](dossiers/hadron-structure/README.md)
