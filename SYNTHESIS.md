@@ -99,3 +99,8 @@ Model odtworzył układ także dla wcześniej niewidzianych typów komórek i zo
 ## Aktualizacja z rund 84–98 — piętnaście nowych wyników
 
 Partia obejmuje pulsar gamma znaleziony metodą kratową, model zaniku ścian domenowych aksjonu, wolniejszą relaksację spinu ekscytonów Rydberga, mechanikę dojrzewania kardiomiocytów, strojenie hamowania w korze myszy, mapowanie metabolitów jelitowych przez biosensor, nowe funkcje mikrobiałka RPL41, kowalencyjny hit wobec FGFR, obrazowanie przez statystykę fotonów, prognozowanie tajfunów z predyktorami fizycznymi, strukturę maszynerii CAST, wzrost zbóż w suszy, kontrolowaną syntezę polisacharydów, peptydy działające na dwa cele oraz mapowanie wariantów ryzyka choroby wieńcowej. To mieszanka obserwacji, eksperymentów, modeli i narzędzi; każde twierdzenie i jego ograniczenia są rozdzielone w osobnym dzienniku. [Zbiorczy spis rund 84–98](dossiers/research-batch-84-98.md).
+
+
+## Aktualizacja z rund 99–103 — UAP, życie pozaziemskie, piramidy i „Matrix”
+
+W sprawie Gizy czasopismo wycofało artykuł SAR, który twierdził, że odtworzył wnętrze piramidy Chufu; osobny model komputerowy ramp ocenia, że jeden scenariusz mógłby zmieścić się w 20–27 latach, ale nie ma dowodu archeologicznego, że właśnie tak budowano. Raport AARO za FY2025 wyjaśnia 370 spraw jako zwyczajne obiekty, lecz reszta pozostaje ograniczona brakiem danych. NASA nadal przygotowuje się do poszukiwania życia — studium PESTO wskazuje luki w instrumentach i w całym łańcuchu próbkowania; nie raportuje detekcji. Dla hipotezy symulacji pojawiły się ilościowe ograniczenia dla symulacji przy znanej fizyce, ale nie rozstrzygają one scenariuszy spoza tych założeń. [Zbiorczy przegląd i dzienniki rund 99–103](dossiers/status-gwiazdy-2026-12-03.md).
