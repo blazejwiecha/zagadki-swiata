@@ -1,6 +1,6 @@
 # Notatnik badań: trudne tematy bez skrótów
 
-**Aktualizacja:** 3 grudnia 2026 · **Najnowszy wpis:** runda 103
+**Aktualizacja:** 3 grudnia 2026 · **Najnowszy wpis:** runda 111nia 2026 · **Najnowszy wpis:** runda 103
 
 Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie wiemy. Szczegółowe argumenty oraz bibliografia są w dziennikach rund i dossier.
 
