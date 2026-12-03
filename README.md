@@ -1,6 +1,6 @@
 # Notatnik badań: trudne tematy bez skrótów
 
-**Aktualizacja:** 3 grudnia 2026 · **Najnowszy wpis:** runda 111nia 2026 · **Najnowszy wpis:** runda 103
+**Aktualizacja:** 3 grudnia 2026 · **Najnowszy wpis:** runda 111
 
 Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie wiemy. Szczegółowe argumenty oraz bibliografia są w dziennikach rund i dossier.
 
@@ -8,11 +8,11 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 | Runda | Temat i wynik | Status dowodu | Szczegóły |
 |---:|---|---|---|
-| 103 | Analiza ograniczeń energii i informacji argumentuje, że pełna symulacja Wszechświata lub Ziemi przy znanej fizyce wymaga niewykonalnych zasobów; nie wyklucza scenariuszy z inną fizyką, niższą wiernością ani twierdzeń niemożliwych do testowania. | Recenzowany artykuł teoretyczny w Frontiers in Physics (2025); szacunki oparte na granicach informacyjnych i założeniach modelu | [Dziennik 103](research-log/2026-12-03-round-103.md) |
-| 102 | Nowe studium NASA opisuje, gdzie sygnał życia może ginąć podczas pobierania i analizy próbek z Marsa, Europy i Enceladusa; podkreśla brak misji dedykowanej bezpośredniemu wykrywaniu życia od czasów Vikinga oraz niedojrzałość części instrumentów. | Raport techniczny NASA PESTO z 2026 r.; model ilościowy oparty na analogach ziemskich | [Dziennik 102](research-log/2026-12-03-round-102.md) |
-| 101 | Raport obejmujący zdarzenia do 30 maja 2025 podaje 319 nowych zgłoszeń; AARO rozwiązało 370 spraw, licząc także starsze, a wszystkie rozwiązane przypisało zwykłym obiektom. Wiele zgłoszeń nadal ogranicza brak dobrych danych. | Raport urzędowy AARO opublikowany 20.07.2026 | [Dziennik 101](research-log/2026-12-03-round-101.md) |
-| 100 | Nowy model obliczeniowy ramp zintegrowanych z krawędziami piramidy uzyskuje 20–27 lat dla budowy wraz z logistyką zewnętrzną. To test wykonalności wybranego scenariusza, a nie odkrycie archeologiczne potwierdzające, że tak właśnie budowano. | Recenzowany artykuł Open Access; geometria parametryczna, symulacja logistyki i FEA | [Dziennik 100](research-log/2026-12-03-round-100.md) |
-| 99 | Czasopismo wycofało artykuł, który twierdził, że SAR odsłonił rozbudowane nieznane struktury w piramidzie Chufu; wskazało poważne błędy metodologiczne i statystyczne podważające wnioski. To korekta konkretnej publikacji, nie dowód, że w piramidach nie ma nieznanych przestrzeni. | Formalna retraction w recenzowanym Remote Sensing, 10.08.2026 | [Dziennik 99](research-log/2026-12-03-round-99.md) |
+| 111 | Informatyka teoretyczna formalizuje warunki, w jakich jeden świat mógłby obliczać drugi; to nie jest test obserwacyjny hipotezy symulacji. | Recenzowany artykuł teoretyczny, *Journal of Physics: Complexity* (2025) | [Dziennik 111](research-log/2026-12-03-round-111.md) |
+| 110 | Magnetometr Galileo Project przeszedł uruchomienie i porównanie z USGS; publikacja nie raportuje detekcji UAP. | Recenzowane badanie aparatury i sześciomiesięcznych danych, 2025 | [Dziennik 110](research-log/2026-12-03-round-110.md) |
+| 109 | Dwie struktury koło Czerwonej Piramidy mogą być tamami; bez wykopalisk i chronologii ich funkcja oraz związek z budową pozostają hipotezą. | Recenzowany artykuł Open Access; analiza satelitarna, zlewni i paleoklimatu (2026) | [Dziennik 109](research-log/2026-12-03-round-109.md) |
+| 108 | Nowa inskrypcja saficka może przedstawiać Allāha jako stwórcę związanego ze światłem; to interpretacja jednego tekstu, nie jednolita teologia Arabii. | Recenzowany artykuł epigraficzny, *Journal of Semitic Studies* (2025) | [Dziennik 108](research-log/2026-12-03-round-108.md) |
+| 107 | Wskaźniki statystyczne oceniają nietypowość pięciu zdjęć Apollo 12 względem artefaktów z tej samej rolki; nietypowość nie określa pochodzenia. | Recenzowane badanie metodologiczne, *Discover Space* (27.11.2026) | [Dziennik 107](research-log/2026-12-03-round-107.md) |
 
 ## Jak szybko znaleźć informacje
 
@@ -24,6 +24,7 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 ## Dossier tematyczne
 
+- [Przegląd rund 104–111: co mówią nowe pomiary i analizy](dossiers/research-batch-104-111.md)
 - [Aktualizacje: UAP, życie, piramidy i symulacja (3.12.2026)](dossiers/status-gwiazdy-2026-12-03.md)
 
 - [Zbiorczy spis rund 84–98: piętnaście wyników naukowych](dossiers/research-batch-84-98.md)
