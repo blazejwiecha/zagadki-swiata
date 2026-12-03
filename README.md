@@ -1,6 +1,6 @@
 # Notatnik badań: trudne tematy bez skrótów
 
-**Aktualizacja:** 2 grudnia 2026 · **Najnowszy wpis:** runda 98
+**Aktualizacja:** 3 grudnia 2026 · **Najnowszy wpis:** runda 103
 
 Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie wiemy. Szczegółowe argumenty oraz bibliografia są w dziennikach rund i dossier.
 
@@ -8,11 +8,11 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 | Runda | Temat i wynik | Status dowodu | Szczegóły |
 |---:|---|---|---|
-| 98 | Analiza tętnic wieńcowych łączy warianty GWAS z enhancerami, typami i stanami komórek oraz genami; 11 269 caQTL i testy CRISPRi/Perturb-seq wskazują m.in. program przebudowy macierzy zewnątrzkomórkowej mięśni gładkich. | Recenzowany artykuł Nature; multi-omics z ludzkiej tkanki oraz funkcjonalne testy CRISPRi | [Dziennik 98](research-log/2026-12-02-round-98.md) |
-| 97 | ORIDTP wygenerował peptydy koagonistyczne GLP-1R/GCGR poprawiające masę i glikemię u myszy oraz inhibitory PD-1/CTLA-4; w modelu mysich nowotworów z humanizowanymi punktami kontrolnymi jeden kandydat zmniejszył objętość guza o 94,2% względem kontroli. | Recenzowany artykuł Nature; eksperymenty komórkowe i przedkliniczne modele mysie | [Dziennik 97](research-log/2026-12-02-round-97.md) |
-| 96 | Nowa strategia polimeryzacji enzymatycznej uzyskała naturalne polisacharydy do 660 kg/mol przy polidyspersyjności poniżej 1,05, z mechanizmem opartym na szybkim równoważeniu związanych i wolnych inicjatorów. | Recenzowany artykuł Nature; synteza eksperymentalna i analiza mechanizmu | [Dziennik 96](research-log/2026-12-02-round-96.md) |
-| 95 | Ekspresja EpTFIIAγ z grzyba ekstremofilnego w badanych liniach pszenicy, ryżu i kukurydzy zwiększała odporność na suszę; polepszony plon przy ograniczonej wodzie raportowano w doświadczeniach polowych, lecz efekt różnił się między gatunkami i warunkami. | Recenzowany artykuł Nature; transgeniczne linie i testy polowe | [Dziennik 95](research-log/2026-12-02-round-95.md) |
-| 94 | Cryo-EM i testy transpozycji rekonstruują kolejne etapy PseCAST: od rozpoznania celu i oligomeryzacji TnsC do rekrutacji oraz aktywacji TnsAB; holokompleks ma ok. 1,2 MDa. | Recenzowany artykuł Nature; struktury cryo-EM połączone z walidacją funkcjonalną | [Dziennik 94](research-log/2026-12-02-round-94.md) |
+| 103 | Analiza ograniczeń energii i informacji argumentuje, że pełna symulacja Wszechświata lub Ziemi przy znanej fizyce wymaga niewykonalnych zasobów; nie wyklucza scenariuszy z inną fizyką, niższą wiernością ani twierdzeń niemożliwych do testowania. | Recenzowany artykuł teoretyczny w Frontiers in Physics (2025); szacunki oparte na granicach informacyjnych i założeniach modelu | [Dziennik 103](research-log/2026-12-03-round-103.md) |
+| 102 | Nowe studium NASA opisuje, gdzie sygnał życia może ginąć podczas pobierania i analizy próbek z Marsa, Europy i Enceladusa; podkreśla brak misji dedykowanej bezpośredniemu wykrywaniu życia od czasów Vikinga oraz niedojrzałość części instrumentów. | Raport techniczny NASA PESTO z 2026 r.; model ilościowy oparty na analogach ziemskich | [Dziennik 102](research-log/2026-12-03-round-102.md) |
+| 101 | Raport obejmujący zdarzenia do 30 maja 2025 podaje 319 nowych zgłoszeń; AARO rozwiązało 370 spraw, licząc także starsze, a wszystkie rozwiązane przypisało zwykłym obiektom. Wiele zgłoszeń nadal ogranicza brak dobrych danych. | Raport urzędowy AARO opublikowany 20.07.2026 | [Dziennik 101](research-log/2026-12-03-round-101.md) |
+| 100 | Nowy model obliczeniowy ramp zintegrowanych z krawędziami piramidy uzyskuje 20–27 lat dla budowy wraz z logistyką zewnętrzną. To test wykonalności wybranego scenariusza, a nie odkrycie archeologiczne potwierdzające, że tak właśnie budowano. | Recenzowany artykuł Open Access; geometria parametryczna, symulacja logistyki i FEA | [Dziennik 100](research-log/2026-12-03-round-100.md) |
+| 99 | Czasopismo wycofało artykuł, który twierdził, że SAR odsłonił rozbudowane nieznane struktury w piramidzie Chufu; wskazało poważne błędy metodologiczne i statystyczne podważające wnioski. To korekta konkretnej publikacji, nie dowód, że w piramidach nie ma nieznanych przestrzeni. | Formalna retraction w recenzowanym Remote Sensing, 10.08.2026 | [Dziennik 99](research-log/2026-12-03-round-99.md) |
 
 ## Jak szybko znaleźć informacje
 
@@ -23,6 +23,8 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 5. **[Archiwum dawnego README](HISTORY.md)** — starsze, rozwinięte streszczenia z poprzedniej strony głównej.
 
 ## Dossier tematyczne
+
+- [Aktualizacje: UAP, życie, piramidy i symulacja (3.12.2026)](dossiers/status-gwiazdy-2026-12-03.md)
 
 - [Zbiorczy spis rund 84–98: piętnaście wyników naukowych](dossiers/research-batch-84-98.md)
 
