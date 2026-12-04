@@ -1,6 +1,6 @@
 # Notatnik badań: trudne tematy bez skrótów
 
-**Aktualizacja:** 3 grudnia 2026 · **Najnowszy wpis:** runda 111
+**Aktualizacja:** 4 grudnia 2026 · **Najnowszy wpis:** runda 121
 
 Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie wiemy. Szczegółowe argumenty oraz bibliografia są w dziennikach rund i dossier.
 
@@ -24,7 +24,7 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 ## Dossier tematyczne
 
-- [Przegląd rund 104–111: co mówią nowe pomiary i analizy](dossiers/research-batch-104-111.md)
+- [Dziesięć rund 112–121: UFO, piramidy, bogowie i „Matrix”](dossiers/research-batch-112-121.md)\n- [Przegląd rund 104–111: co mówią nowe pomiary i analizy](dossiers/research-batch-104-111.md)
 - [Aktualizacje: UAP, życie, piramidy i symulacja (3.12.2026)](dossiers/status-gwiazdy-2026-12-03.md)
 
 - [Zbiorczy spis rund 84–98: piętnaście wyników naukowych](dossiers/research-batch-84-98.md)
