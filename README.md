@@ -1,6 +1,6 @@
 # Notatnik badań: trudne tematy bez skrótów
 
-**Aktualizacja:** 4 grudnia 2026 · **Najnowszy wpis:** runda 121
+**Aktualizacja:** 4 grudnia 2026 · **Najnowszy wpis:** runda 131
 
 Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie wiemy. Szczegółowe argumenty oraz bibliografia są w dziennikach rund i dossier.
 
@@ -8,11 +8,11 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 | Runda | Temat i wynik | Status dowodu | Szczegóły |
 |---:|---|---|---|
-| 121 | Piasek pod świątynią Isztar pochodzi z odległego źródła; datowanie z poziomu nad warstwą nie datuje samego piasku. | Recenzowane badanie geoarcheologiczne (2026) | [Dziennik 121](research-log/2026-12-04-round-121.md) |
-| 120 | Papirusy łączą rytuał przeciw Apopisowi z materialną praktyką egipską; nie potwierdzają istnienia bóstwa. | Recenzowane badanie tekstu i kontekstu archeologicznego (2026) | [Dziennik 120](research-log/2026-12-04-round-120.md) |
-| 119 | „Simulation Expectation” rozwija argument probabilistyczny zależny od założeń o obserwatorach. | Recenzowany argument filozoficzny (2026) | [Dziennik 119](research-log/2026-12-04-round-119.md) |
-| 118 | Fotometria obywatelska pokazuje sposób pomiaru cech „orbs” w trzech filmach; nie identyfikuje źródeł. | Artykuł metodologiczny, *Journal of Scientific Exploration* (2026) | [Dziennik 118](research-log/2026-12-04-round-118.md) |
-| 117 | Podziemny kompleks w jednym domu w Aphrodisias dokumentuje trwanie prywatnego kultu Kybele do VII w. | Nowe wykopaliska opisane w *Journal of Roman Studies* (2026) | [Dziennik 117](research-log/2026-12-04-round-117.md) |
+| 131 | Propozycja szukania desynchronizacji audio-wideo jest tekstem pipeline’u AI, bez ludzkiej recenzji i bez przeprowadzonego badania. | Niezweryfikowany tekst AI (2026) | [Dziennik 131](research-log/2026-12-04-round-131.md) |
+| 130 | SSRN publikuje matematyczny model Matrixa, ale nie raportuje eksperymentu ani wykrycia. | Preprint / working paper | [Dziennik 130](research-log/2026-12-04-round-130.md) |
+| 129 | Rzadkie naczynie z wężowym uchwytem może wskazywać na kult Sabazjosa w rzymskiej willi. | Recenzowany artykuł archeologiczny (2026) | [Dziennik 129](research-log/2026-12-04-round-129.md) |
+| 128 | Sanktuaria w Lachisz wspierają hipotezę lokalnych praktyk kultowych grup rodzinnych. | Recenzowany artykuł archeologiczny (2026) | [Dziennik 128](research-log/2026-12-04-round-128.md) |
+| 127 | Analiza 11 tys. greckich inskrypcji wskazuje trendy i różnice w zapisie dedykacji. | Recenzowana analiza cyfrowa (2026) | [Dziennik 127](research-log/2026-12-04-round-127.md) |
 
 ## Jak szybko znaleźć informacje
 
@@ -23,6 +23,8 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 5. **[Archiwum dawnego README](HISTORY.md)** — starsze, rozwinięte streszczenia z poprzedniej strony głównej.
 
 ## Dossier tematyczne
+
+- [Dziesięć kolejnych rund 122–131: co potwierdzają nowe badania, a co pozostaje hipotezą](dossiers/research-batch-122-131.md)
 
 - [Dziesięć rund 112–121: UFO, piramidy, bogowie i „Matrix”](dossiers/research-batch-112-121.md)
 - [Przegląd rund 104–111: co mówią nowe pomiary i analizy](dossiers/research-batch-104-111.md)
