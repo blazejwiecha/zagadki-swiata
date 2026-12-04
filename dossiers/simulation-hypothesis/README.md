@@ -99,3 +99,7 @@ Preprint SSRN przedstawia ramy matematyczne, ale nie raportuje doświadczenia, n
 ## Runda 131 — „glitche” audio-wideo
 
 Tekst AI proponuje szukanie desynchronizacji pod założeniem określonej architektury symulatora. Strona deklaruje brak ludzkiej recenzji, a eksperymentu nie przeprowadzono; to nie dowód Matrixa. Szczegóły: [runda 131](../../research-log/2026-12-04-round-131.md). Źródło S42.
+
+## Runda 141 — Holometer i konkretne modele szumu holograficznego
+
+Pomiar nie wykrył postulowanych szybkich rotacyjnych fluktuacji czasoprzestrzeni i ograniczył dany model. To nie jest test wszystkich wersji hipotezy symulacji ani obalenie zasady holograficznej. [Dziennik rundy 141](../../research-log/2026-12-04-round-141.md). Źródło S43.
