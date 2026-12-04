@@ -1,6 +1,6 @@
 # Dossier: piramidy
 
-**Ostatnia aktualizacja:** 2026-11-26  
+**Ostatnia aktualizacja:** 2026-12-04
 **Zakres:** egipskie piramidy, zwłaszcza piramida Chufu w Gizie; budowniczowie, logistyka, narzędzia, transport i podnoszenie bloków; twierdzenia o obcych i niezwykłych technologiach.
 
 ## Co jest ustalone mocno
@@ -167,3 +167,18 @@ Recenzowany artykuł Rosella Roiga z listopada 2026 r. ocenia, czy model zintegr
 To są kandydackie zbieżności wskazujące, gdzie mierzyć; autor wyraźnie nie uznaje ich za dowód związku przyczynowego. Dla Chefrena nie ma opublikowanej, metrycznej serii warstw o rozdzielczości potrzebnej do testu statystycznego; obserwacje pochodzą z istniejących modeli i są częściowo przybliżone. Wcięcie narożne wymaga sprawdzenia, a erozja, rabunek lub naprawy pozostają alternatywami. Zgodność symulacji z horyzontem panowania pokazuje wykonalność modelu, nie jego historyczne użycie.
 
 **Ocena:** nowy, recenzowany zestaw falsyfikowalnych celów pomiarowych dla IER, ale brak bezpośredniego dowodu rampy. Potrzebne są niezależne pomiary TLS/SfM z kontrolą terenową i jawnie oszacowaną niepewnością. Pełna analiza: [runda 54](../../research-log/2026-11-27-round-54.md); źródło P22 w [rejestrze](../../sources/README.md).
+
+
+## Runda 114 — interpretacje geometryczne
+
+Artykuł „The Ancient Language of the Great Pyramid” sam opisuje pięć „logoi” jako analogiczną ramę i nie twierdzi, że odkrył kod pozostawiony przez Egipcjan. Równanie Eulera potwierdza wewnętrzną poprawność generowanych brył, nie starożytną intencję. Szczegóły: [runda 114](../../research-log/2026-12-04-round-114.md). Źródło P41.
+
+
+## Runda 115 — mikrosejsmika piramidy Chufu
+
+37 punktów pomiarowych ujawnia różnicę częstotliwości odpowiedzi między większością badanych elementów piramidy (~2,0–2,6 Hz) a gruntem (~0,6 Hz). To parametr do dalszego modelowania, a nie test trzęsienia ziemi. Wskaźnik Kg dotyczy gruntu, nie bezpieczeństwa całej konstrukcji; autorzy określają intencjonalny projekt sejsmiczny jako spekulację. Szczegóły: [runda 115](../../research-log/2026-12-04-round-115.md). Źródło P23.
+
+
+## Runda 116 — mastaba Akhmerutnisuta
+
+Dokumentacja z 2023 r. i ponowna analiza archiwów odsłania fazy budowy i dekoracje niezapisane przez dawnych archeologów. To nowe spojrzenie na zmianę przestrzeni nekropolii i ochronę zabytku, nie badanie komór ani metody budowy Wielkiej Piramidy. Szczegóły: [runda 116](../../research-log/2026-12-04-round-116.md). Źródło P42.
