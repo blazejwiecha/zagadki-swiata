@@ -202,3 +202,27 @@ Znaleziska z IX w. p.n.e. wspierają rekonstrukcję lokalnego kultu rodzinnego o
 ## Runda 129 — naczynie z wężowym uchwytem
 
 Analizy i porównania ikonografii wiążą rzadkie naczynie z willi w Hiszpanii z kultem Sabazjosa. To mocna propozycja interpretacji konkretnego artefaktu, nie dowód powszechnego kultu. Szczegóły: [runda 129](../../research-log/2026-12-04-round-129.md). Źródło R48.
+
+## Runda 132 — badanie modlitwy przy bólu i lęku
+
+RCT z 180 pacjentami wykazało poprawę części samoopisowych wyników po krótkiej modlitwie względem muzyki. Uczestnicy znali rodzaj interwencji; sam wynik nie identyfikuje boskiej przyczyny. [Runda 132](../../research-log/2026-12-04-round-132.md). Źródło R49.
+
+## Runda 133 — doświadczenia podczas resuscytacji
+
+AWARE-II opisuje wspomnienia części ocalałych, a w nielicznych monitorowanych przypadkach odnotowuje EEG z pewnymi rytmami podczas CPR. Mała próba nie rozstrzyga mechanizmu ani istnienia duszy lub życia po śmierci. [Runda 133](../../research-log/2026-12-04-round-133.md). Źródło R50.
+
+## Rundy 134–135 — argument z dostrojenia kosmologicznego
+
+Przegląd naukowy i filozoficzny przedstawia dostrojenie jako istotne pytanie o parametry Wszechświata oraz porównuje teizm, multiversum i inne propozycje. Krytyka Bayesowska wskazuje, że prawdopodobieństwa używane w argumencie wymagają niezależnego uzasadnienia. Żaden z tekstów nie jest empiryczną detekcją projektanta; nie wykluczają też logicznie Boga. [Runda 134](../../research-log/2026-12-04-round-134.md), [runda 135](../../research-log/2026-12-04-round-135.md). Źródła R51–R52.
+
+## Runda 136 — boskie ukrycie
+
+Kognitywistyka religii komplikuje założenia o tym, jak powszechna i „naturalna” ma być wiara. To ważne dla przesłanek argumentu z ukrycia, lecz samo nie rozstrzyga go ani nie mierzy istnienia Boga. [Dziennik rundy 136](../../research-log/2026-12-04-round-136.md). Źródło R53.
+
+## Runda 137 — style myślenia a deklarowana wiara
+
+Badanie 7 771 studentów z 19 krajów wykryło związek między refleksyjnością poznawczą a deklarowanym niedowiarstwem, z różnicami kulturowymi. Korelacja nie określa prawdziwości przekonania religijnego. [Dziennik rundy 137](../../research-log/2026-12-04-round-137.md). Źródło R54.
+
+### Wniosek po rundach 132–137
+
+W tej serii nie ma empirycznego wyniku, który dowodzi istnienia albo nieistnienia Boga. Badanie modlitwy mierzy efekt interwencji, relacje z resuscytacji są wspomnieniami, dostrojenie jest argumentem interpretacyjnym, a psychologia wiary opisuje przekonania. Każde może zmienić ocenę określonej przesłanki, lecz nie wolno zamieniać go w dowód na byt nadprzyrodzony.
