@@ -189,3 +189,16 @@ Fragmenty papirusu z świątyni Totmesa III są odczytywane jako teksty rytuału
 ## Runda 121 — warstwa piasku pod świątynią Isztar w Aszur
 
 Analiza mineralogiczna wiąże piasek z rejonem Zagros/Lesser Zab, a próbka z podłogi nad warstwą datuje poziom na 2896–2702 calBC przy 95,4%. Celowe użycie odległego materiału jest prawdopodobne, ale jego motywacja religijna i związek z pochodzeniem Isztar nie wynikają bezpośrednio z minerałów. Szczegóły: [runda 121](../../research-log/2026-12-04-round-121.md). Źródło R45.
+
+
+## Runda 127 — greckie inskrypcje wotywne
+
+Analiza ok. 11 tys. napisów pokazuje zróżnicowanie sposobu zapisywania dedykacji w czasie i regionach. Potwierdza historyczne praktyki, nie istnienie adresowanych bóstw. Szczegóły: [runda 127](../../research-log/2026-12-04-round-127.md). Źródło R46.
+
+## Runda 128 — sąsiedzkie sanktuaria w Lachisz
+
+Znaleziska z IX w. p.n.e. wspierają rekonstrukcję lokalnego kultu rodzinnego obok form bardziej scentralizowanych. Wniosek z jednego stanowiska nie opisuje wszystkich mieszkańców Judy. Szczegóły: [runda 128](../../research-log/2026-12-04-round-128.md). Źródło R47.
+
+## Runda 129 — naczynie z wężowym uchwytem
+
+Analizy i porównania ikonografii wiążą rzadkie naczynie z willi w Hiszpanii z kultem Sabazjosa. To mocna propozycja interpretacji konkretnego artefaktu, nie dowód powszechnego kultu. Szczegóły: [runda 129](../../research-log/2026-12-04-round-129.md). Źródło R48.
