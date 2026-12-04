@@ -8,11 +8,11 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 | Runda | Temat i wynik | Status dowodu | Szczegóły |
 |---:|---|---|---|
-| 111 | Informatyka teoretyczna formalizuje warunki, w jakich jeden świat mógłby obliczać drugi; to nie jest test obserwacyjny hipotezy symulacji. | Recenzowany artykuł teoretyczny, *Journal of Physics: Complexity* (2025) | [Dziennik 111](research-log/2026-12-03-round-111.md) |
-| 110 | Magnetometr Galileo Project przeszedł uruchomienie i porównanie z USGS; publikacja nie raportuje detekcji UAP. | Recenzowane badanie aparatury i sześciomiesięcznych danych, 2025 | [Dziennik 110](research-log/2026-12-03-round-110.md) |
-| 109 | Dwie struktury koło Czerwonej Piramidy mogą być tamami; bez wykopalisk i chronologii ich funkcja oraz związek z budową pozostają hipotezą. | Recenzowany artykuł Open Access; analiza satelitarna, zlewni i paleoklimatu (2026) | [Dziennik 109](research-log/2026-12-03-round-109.md) |
-| 108 | Nowa inskrypcja saficka może przedstawiać Allāha jako stwórcę związanego ze światłem; to interpretacja jednego tekstu, nie jednolita teologia Arabii. | Recenzowany artykuł epigraficzny, *Journal of Semitic Studies* (2025) | [Dziennik 108](research-log/2026-12-03-round-108.md) |
-| 107 | Wskaźniki statystyczne oceniają nietypowość pięciu zdjęć Apollo 12 względem artefaktów z tej samej rolki; nietypowość nie określa pochodzenia. | Recenzowane badanie metodologiczne, *Discover Space* (27.11.2026) | [Dziennik 107](research-log/2026-12-03-round-107.md) |
+| 121 | Piasek pod świątynią Isztar pochodzi z odległego źródła; datowanie z poziomu nad warstwą nie datuje samego piasku. | Recenzowane badanie geoarcheologiczne (2026) | [Dziennik 121](research-log/2026-12-04-round-121.md) |
+| 120 | Papirusy łączą rytuał przeciw Apopisowi z materialną praktyką egipską; nie potwierdzają istnienia bóstwa. | Recenzowane badanie tekstu i kontekstu archeologicznego (2026) | [Dziennik 120](research-log/2026-12-04-round-120.md) |
+| 119 | „Simulation Expectation” rozwija argument probabilistyczny zależny od założeń o obserwatorach. | Recenzowany argument filozoficzny (2026) | [Dziennik 119](research-log/2026-12-04-round-119.md) |
+| 118 | Fotometria obywatelska pokazuje sposób pomiaru cech „orbs” w trzech filmach; nie identyfikuje źródeł. | Artykuł metodologiczny, *Journal of Scientific Exploration* (2026) | [Dziennik 118](research-log/2026-12-04-round-118.md) |
+| 117 | Podziemny kompleks w jednym domu w Aphrodisias dokumentuje trwanie prywatnego kultu Kybele do VII w. | Nowe wykopaliska opisane w *Journal of Roman Studies* (2026) | [Dziennik 117](research-log/2026-12-04-round-117.md) |
 
 ## Jak szybko znaleźć informacje
 
