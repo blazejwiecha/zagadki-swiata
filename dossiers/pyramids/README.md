@@ -195,3 +195,7 @@ Analiza materiałowa wskazuje halit jako główny składnik wykwitów w Komorze 
 ## Runda 126 — możliwy dalszy układ grobowca KV62
 
 Raport projektowy interpretuje anomalie geofizyczne jako możliwe kontynuacje przestrzeni grobowca. Nie jest to odkrycie piramidy ani potwierdzona komnata Nefertiti; potrzebne są niezależne testy i fizyczne potwierdzenie. Szczegóły: [runda 126](../../research-log/2026-12-04-round-126.md). Źródło P45.
+
+## Runda 140 — anomalie przy wschodniej ścianie piramidy Menkaure
+
+Połączenie ERT, GPR i ultradźwięków wskazało dwie anomalie interpretowane jako pustki za wypolerowanymi blokami. To nowe dane o wnętrzu konstrukcji; hipoteza drugiego wejścia nie została potwierdzona i nie ma przesłanek na obcą technologię. [Dziennik rundy 140](../../research-log/2026-12-04-round-140.md). Źródło P46.
