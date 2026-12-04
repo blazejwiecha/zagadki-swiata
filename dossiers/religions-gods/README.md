@@ -1,6 +1,6 @@
 # Dossier: religie i bogowie
 
-**Ostatnia aktualizacja:** 2026-11-27  
+**Ostatnia aktualizacja:** 2026-12-04
 **Zakres:** pochodzenie religijności i konkretnych tradycji, historyczność opowieści religijnych oraz prawdziwość twierdzeń o bogach.
 
 ## Trzy osobne pytania
@@ -169,3 +169,23 @@ Szczegóły: [dziennik rundy 55](../../research-log/2026-11-27-round-55.md). Źr
 Recenzowana analiza GC–MS siedmiu mumii krokodyli wykazała różne kombinacje wosku pszczelego, materiałów sosnowych i smoły cedrowej. Dopiero po zestawieniu z wcześniejszymi publikacjami autorzy wnioskują, że w Kom Ombo przez kilka stuleci utrzymywał się lokalny przepis. To materialny dowód wiedzy rzemieślniczej powiązanej z praktykami kultowymi, nie bezpośrednia rekonstrukcja przekonań ani metafizycznego istnienia Sobka. Liczba próbek jest mała w stosunku do zróżnicowania geograficznego i chronologicznego mumifikacji krokodyli.
 
 Szczegóły: [dziennik rundy 56](../../research-log/2026-11-27-round-56.md). Źródło R41 w [rejestrze](../../sources/README.md).
+
+
+## Runda 112 — przemiany w Himjarze
+
+Gajda (2026) zestawia południowoarabskie inskrypcje i źródła zewnętrzne, rekonstruując przejście od regionalnych panteonów do publicznego monoteizmu judaizującego, a później chrześcijańskich formuł w Himjarze. Bezpośrednio poświadczone są zmiany w publicznym języku religijnym; głębokość konwersji monarchy i ludności to interpretacja. Inskrypcje królewskie nie reprezentują wszystkich prywatnych praktyk. Szczegóły: [runda 112](../../research-log/2026-12-04-round-112.md). Źródło R42.
+
+
+## Runda 117 — domowy kult Kybele w Aphrodisias
+
+Wykopaliska z lat 2024–2025 dokumentują podziemny kompleks z figurkami Kybele i innych bogów, używany według chronologii od IV do początku VII w. n.e. To mocny lokalny dowód na trwanie prywatnego kultu mimo zmian prawnych i oficjalnych. Jedna wyjątkowa rezydencja nie mierzy powszechności zjawiska. Szczegóły: [runda 117](../../research-log/2026-12-04-round-117.md). Źródło R43.
+
+
+## Runda 120 — spalone teksty rytuału przeciw Apopisowi
+
+Fragmenty papirusu z świątyni Totmesa III są odczytywane jako teksty rytuału „Obalenia Apopisa”; celowe spalenie łączy tekst z materialnym działaniem. To bezpośredni ślad historycznej praktyki, nie bytów nadnaturalnych. Szczegóły: [runda 120](../../research-log/2026-12-04-round-120.md). Źródło R44.
+
+
+## Runda 121 — warstwa piasku pod świątynią Isztar w Aszur
+
+Analiza mineralogiczna wiąże piasek z rejonem Zagros/Lesser Zab, a próbka z podłogi nad warstwą datuje poziom na 2896–2702 calBC przy 95,4%. Celowe użycie odległego materiału jest prawdopodobne, ale jego motywacja religijna i związek z pochodzeniem Isztar nie wynikają bezpośrednio z minerałów. Szczegóły: [runda 121](../../research-log/2026-12-04-round-121.md). Źródło R45.
