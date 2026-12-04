@@ -182,3 +182,16 @@ Artykuł „The Ancient Language of the Great Pyramid” sam opisuje pięć „l
 ## Runda 116 — mastaba Akhmerutnisuta
 
 Dokumentacja z 2023 r. i ponowna analiza archiwów odsłania fazy budowy i dekoracje niezapisane przez dawnych archeologów. To nowe spojrzenie na zmianę przestrzeni nekropolii i ochronę zabytku, nie badanie komór ani metody budowy Wielkiej Piramidy. Szczegóły: [runda 116](../../research-log/2026-12-04-round-116.md). Źródło P42.
+
+
+## Runda 124 — skanowanie piramid Sakkary
+
+Modele georeferencyjne czterech piramid dają bazę do monitorowania erozji i deformacji. To pomiar zewnętrznej geometrii, nie skan wnętrza. Szczegóły: [runda 124](../../research-log/2026-12-04-round-124.md). Źródło P43.
+
+## Runda 125 — sole i kamień w piramidzie Chufu
+
+Analiza materiałowa wskazuje halit jako główny składnik wykwitów w Komorze Królowej oraz dokumentuje materiały komór królewskich. Wniosek dotyczy konserwacji, nie ukrytych urządzeń. Szczegóły: [runda 125](../../research-log/2026-12-04-round-125.md). Źródło P44.
+
+## Runda 126 — możliwy dalszy układ grobowca KV62
+
+Raport projektowy interpretuje anomalie geofizyczne jako możliwe kontynuacje przestrzeni grobowca. Nie jest to odkrycie piramidy ani potwierdzona komnata Nefertiti; potrzebne są niezależne testy i fizyczne potwierdzenie. Szczegóły: [runda 126](../../research-log/2026-12-04-round-126.md). Źródło P45.
