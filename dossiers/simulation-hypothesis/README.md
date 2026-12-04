@@ -85,3 +85,8 @@ Vazza (2025) szacuje koszty zasobów dla konkretnych wariantów symulacji (m.in.
 Recenzowany artykuł Beane’a, Davoudi i Savage’a z 2014 r. analizuje możliwe ślady określonej regularnej, sześciennej siatki czasoprzestrzeni. W 2026 r. Harper opublikował własną, prerejestrowaną analizę publicznych 10% danych Auger: nie wykrył wzoru, lecz własne testy mocy wykrywały go dopiero przy dużym sygnale, szczególnie dla 155 zdarzeń powyżej 32 EeV. Praca jest transparentną, ograniczoną analizą na stronie autora; nie jest recenzowanym artykułem, a autor wymienia brak modelowania pól magnetycznych i brak niezależnej replikacji. Wniosek: null result osłabia tylko silną wersję jednej sygnatury, nie rozstrzyga hipotezy symulacji.
 
 Szczegóły: [dziennik rundy 36](../../research-log/2026-11-26-round-36.md). Źródło A56 w [rejestrze](../../sources/README.md).
+
+
+## Runda 119 — „Simulation Expectation”
+
+Thomas rozwija argument probabilistyczny za tym, że możemy być symulowanymi obserwatorami. To filozoficzna analiza zależna od założeń o dowodach i obserwatorach; nie nowy pomiar ani sygnatura Matrixa. Szczegóły: [runda 119](../../research-log/2026-12-04-round-119.md). Źródło S40.
