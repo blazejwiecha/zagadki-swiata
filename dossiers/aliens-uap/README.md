@@ -1,6 +1,6 @@
 # Dossier: życie pozaziemskie i UAP
 
-**Ostatnia aktualizacja:** 2026-11-26  
+**Ostatnia aktualizacja:** 2026-12-04
 **Zakres:** biologiczne życie poza Ziemią, cywilizacje technologiczne, UAP/UFO i twierdzenia o wizytach lub programach odzyskiwania technologii.
 
 ## Pytania, których nie wolno mieszać
@@ -172,3 +172,13 @@ W recenzowanym artykule *Science* zespół Cherubima zgłosił absorpcję metast
 ## Wielkie zderzenia a zachowanie atmosfery egzoplanet (runda 62)
 
 Recenzowany model z *Nature Astronomy* rozpatruje największe zderzenie po rozproszeniu dysku protoplanetarnego. Przyrost masy wzmacnia grawitacyjne związanie atmosfery, a tylko część energii zderzenia ogrzewa płaszcz; topnienie pochłania energię, a metaliczne jądro impaktora przekazuje płaszczowi mało ciepła. W tym bilansie kolizja może ułatwiać zachowanie pierwotnego wodoru, sprzyjając powstawaniu subneptunów, podczas gdy mniejsze planety bez takiego zderzenia mogą tracić atmosfery i stawać się superziemiami. To propozycja modelowa, nie dowód na atmosferę ani życie na konkretnym świecie. Szczegóły: [dziennik rundy 62](../../research-log/2026-11-27-round-62.md); źródło A102 w [rejestrze](../../sources/README.md).
+
+
+## Runda 113 — raporty pilotów
+
+Analiza rozmów pilotów z kontrolą pokazuje, jak świadkowie opisują niepewne zdarzenia i budują wiarygodność w warunkach zawodowych. Materiał z YouTube nie zawiera automatycznie telemetrycznych danych zdarzenia ani jego identyfikacji. Szczegóły: [runda 113](../../research-log/2026-12-04-round-113.md). Źródło A104.
+
+
+## Runda 118 — narzędzie COPP do filmów obywatelskich
+
+Prototyp oblicza cechy obrazu i barwy na trzech wybranych nagraniach; sygnalizuje możliwość standaryzacji analizy filmów z telefonów. Brak kalibracji, niepełna metryka próbek i n=3 nie pozwalają rozpoznać wspólnego obiektu czy technologii. Szczegóły: [runda 118](../../research-log/2026-12-04-round-118.md). Źródło A105.
