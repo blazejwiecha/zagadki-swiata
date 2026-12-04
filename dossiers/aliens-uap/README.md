@@ -182,3 +182,12 @@ Analiza rozmów pilotów z kontrolą pokazuje, jak świadkowie opisują niepewne
 ## Runda 118 — narzędzie COPP do filmów obywatelskich
 
 Prototyp oblicza cechy obrazu i barwy na trzech wybranych nagraniach; sygnalizuje możliwość standaryzacji analizy filmów z telefonów. Brak kalibracji, niepełna metryka próbek i n=3 nie pozwalają rozpoznać wspólnego obiektu czy technologii. Szczegóły: [runda 118](../../research-log/2026-12-04-round-118.md). Źródło A105.
+
+
+## Runda 122 — model SETI inspirowany świetlikami
+
+Praca modeluje proste sygnały, które wyróżniają się na tle naturalnych pulsarów; używa jednak sekwencji wygenerowanych komputerowo, a nie wykrytego sygnału obcych. Szczegóły: [runda 122](../../research-log/2026-12-04-round-122.md). Źródło A106.
+
+## Runda 123 — procedury potwierdzania sygnałów ETI
+
+Zasady IAA z 2026 r. wymagają m.in. niezależnej weryfikacji, archiwizacji danych i recenzowanego raportu. To standard postępowania, nie informacja o wykryciu. Szczegóły: [runda 123](../../research-log/2026-12-04-round-123.md). Źródło A107.
