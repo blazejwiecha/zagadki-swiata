@@ -191,3 +191,11 @@ Praca modeluje proste sygnały, które wyróżniają się na tle naturalnych pul
 ## Runda 123 — procedury potwierdzania sygnałów ETI
 
 Zasady IAA z 2026 r. wymagają m.in. niezależnej weryfikacji, archiwizacji danych i recenzowanego raportu. To standard postępowania, nie informacja o wykryciu. Szczegóły: [runda 123](../../research-log/2026-12-04-round-123.md). Źródło A107.
+
+## Runda 138 — SETI w paśmie 25–50 GHz
+
+COSMIC/VLA opublikował pierwsze poszukiwanie technosygnatur w tym zakresie częstotliwości. Nie znaleziono kandydata wśród 45 celów Gaia; wynik dotyczy tylko zbadanych celów, czułości i rodzaju sygnału. [Dziennik rundy 138](../../research-log/2026-12-04-round-138.md). Źródło A108.
+
+## Runda 139 — przegląd możliwych technosygnatur
+
+Wieloautorski preprint na arXiv mapuje proponowane poszukiwania od Ziemi po skalę galaktyczną. To przegląd możliwości, nie odkrycie sygnatury ani potwierdzenie, że UFO są statkami obcych. [Dziennik rundy 139](../../research-log/2026-12-04-round-139.md). Źródło A109.
