@@ -90,3 +90,12 @@ Szczegóły: [dziennik rundy 36](../../research-log/2026-11-26-round-36.md). Źr
 ## Runda 119 — „Simulation Expectation”
 
 Thomas rozwija argument probabilistyczny za tym, że możemy być symulowanymi obserwatorami. To filozoficzna analiza zależna od założeń o dowodach i obserwatorach; nie nowy pomiar ani sygnatura Matrixa. Szczegóły: [runda 119](../../research-log/2026-12-04-round-119.md). Źródło S40.
+
+
+## Runda 130 — model probabilistyczny bez testu empirycznego
+
+Preprint SSRN przedstawia ramy matematyczne, ale nie raportuje doświadczenia, niezależnej replikacji ani wyniku różnicującego symulację od zwykłej fizyki. Szczegóły: [runda 130](../../research-log/2026-12-04-round-130.md). Źródło S41.
+
+## Runda 131 — „glitche” audio-wideo
+
+Tekst AI proponuje szukanie desynchronizacji pod założeniem określonej architektury symulatora. Strona deklaruje brak ludzkiej recenzji, a eksperymentu nie przeprowadzono; to nie dowód Matrixa. Szczegóły: [runda 131](../../research-log/2026-12-04-round-131.md). Źródło S42.
