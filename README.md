@@ -1,6 +1,6 @@
 # Notatnik badań: trudne tematy bez skrótów
 
-**Aktualizacja:** 4 grudnia 2026 · **Najnowszy wpis:** runda 131
+**Aktualizacja:** 4 grudnia 2026 · **Najnowszy wpis:** runda 141
 
 Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie wiemy. Szczegółowe argumenty oraz bibliografia są w dziennikach rund i dossier.
 
@@ -8,11 +8,11 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 | Runda | Temat i wynik | Status dowodu | Szczegóły |
 |---:|---|---|---|
-| 131 | Propozycja szukania desynchronizacji audio-wideo jest tekstem pipeline’u AI, bez ludzkiej recenzji i bez przeprowadzonego badania. | Niezweryfikowany tekst AI (2026) | [Dziennik 131](research-log/2026-12-04-round-131.md) |
-| 130 | SSRN publikuje matematyczny model Matrixa, ale nie raportuje eksperymentu ani wykrycia. | Preprint / working paper | [Dziennik 130](research-log/2026-12-04-round-130.md) |
-| 129 | Rzadkie naczynie z wężowym uchwytem może wskazywać na kult Sabazjosa w rzymskiej willi. | Recenzowany artykuł archeologiczny (2026) | [Dziennik 129](research-log/2026-12-04-round-129.md) |
-| 128 | Sanktuaria w Lachisz wspierają hipotezę lokalnych praktyk kultowych grup rodzinnych. | Recenzowany artykuł archeologiczny (2026) | [Dziennik 128](research-log/2026-12-04-round-128.md) |
-| 127 | Analiza 11 tys. greckich inskrypcji wskazuje trendy i różnice w zapisie dedykacji. | Recenzowana analiza cyfrowa (2026) | [Dziennik 127](research-log/2026-12-04-round-127.md) |
+| 141 | Holometer ogranicza konkretny model fluktuacji czasoprzestrzeni; nie testuje wszystkich Matrixów. | Recenzowany pomiar fizyczny | [Dziennik 141](research-log/2026-12-04-round-141.md) |
+| 140 | Dwie anomalie przy wschodniej ścianie piramidy Menkaure; funkcja jako wejście niepotwierdzona. | Recenzowane badanie nieniszczące | [Dziennik 140](research-log/2026-12-04-round-140.md) |
+| 139 | Przegląd technosygnatur porządkuje pomysły, ale nie opisuje detekcji obcych. | Preprint przeglądowy | [Dziennik 139](research-log/2026-12-04-round-139.md) |
+| 138 | SETI w 25–50 GHz nie znalazło kandydata w próbie 45 gwiazd. | Recenzowane badanie obserwacyjne | [Dziennik 138](research-log/2026-12-04-round-138.md) |
+| 137 | Związek refleksyjności z deklarowaną wiarą różnił się kulturowo; nie rozstrzyga istnienia Boga. | Recenzowane badanie międzykulturowe | [Dziennik 137](research-log/2026-12-04-round-137.md) |
 
 ## Jak szybko znaleźć informacje
 
@@ -24,6 +24,7 @@ Indeks poszukiwań Błażeja: co zmierzono, co wynika z danych i czego nadal nie
 
 ## Dossier tematyczne
 
+- [Dziesięć kolejnych rund 132–141: bogowie, SETI, piramida Menkaure i Matrix](dossiers/research-batch-132-141.md)
 - [Dziesięć kolejnych rund 122–131: co potwierdzają nowe badania, a co pozostaje hipotezą](dossiers/research-batch-122-131.md)
 
 - [Dziesięć rund 112–121: UFO, piramidy, bogowie i „Matrix”](dossiers/research-batch-112-121.md)
